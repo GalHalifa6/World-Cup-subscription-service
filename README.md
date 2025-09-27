@@ -185,7 +185,7 @@ logout
 ```
 ## Authors / Credits
 
-- **Author:** Ron Kadosh
+- **Author:** Gal Halifa
 - **Course:** System Programming Laboratory (SPL), Ben-Gurion University (Semester A, 2023)
 - **Notes:**  
   The basic project structure and the Server TCP/REACTOR implementation were provided by the course staff and TAs.  
